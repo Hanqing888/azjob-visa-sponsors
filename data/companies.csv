@@ -1,406 +1,447 @@
 company,industry,hq_country,open_jobs,jobs_stating_visa_sponsorship,h1b_approvals_latest_fy,h1b_fiscal_year,uk_licensed_sponsor,uk_sponsor_routes,hiring_countries,azjob_page
-Anthropic,ai,US,609,603,76,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,US GB DE AU IE FR CH CA IT,https://azjob.work/company/anthropic
-Verkada,hardware,US,157,126,41,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,US GB AU MX CA PL FR IT DE SE DK IE,https://azjob.work/company/verkada
-Monzo,fintech,GB,54,32,,,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,GB ES IE,https://azjob.work/company/monzo
-N26,fintech,DE,31,31,,,,,DE ES FR,https://azjob.work/company/n26
-Perk,,,28,28,,,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,GB DE,https://azjob.work/company/perk
-SwissPeak Partners GmbH,,,24,24,,,,,CH,https://azjob.work/company/swisspeak-partners-gmbh
-adesso Netherlands,,,20,20,,,,,NL,https://azjob.work/company/adesso-netherlands
-Nebius,,,17,17,,,yes,Skilled Worker,CH GB NL,https://azjob.work/company/nebius
-Eh Group,,,16,16,,,,,CH,https://azjob.work/company/eh-group
-Refractal,,,16,16,,,,,GB,https://azjob.work/company/refractal
-Oviva,,,15,15,,,yes,Skilled Worker,CH,https://azjob.work/company/oviva
-Affirm,fintech,US,189,14,92,2025,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,US CA GB PL ES AU,https://azjob.work/company/affirm
-Optics11,,,14,14,,,,,NL,https://azjob.work/company/optics11
-OpenAI,ai,US,715,13,125,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,US GB IE DE AU FR BR CA ES CH SE,https://azjob.work/company/openai
-Mistral.ai,,,14,13,13,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,FR GB DE,https://azjob.work/company/mistral-ai
-Centric,,,13,13,,,,,NL,https://azjob.work/company/centric
-Alan,health,FR,11,11,,,yes,Skilled Worker,FR,https://azjob.work/company/alan
-Conflux,,,11,11,,,,,NL,https://azjob.work/company/conflux
-Wypoon,,,11,11,,,,,NL,https://azjob.work/company/wypoon
-Wayve,mobility,GB,10,10,29,2025,yes,Skilled Worker,DE GB,https://azjob.work/company/wayve
-Harmattan Ai,,,10,10,,,,,CH,https://azjob.work/company/harmattan-ai
-trivago,consumer,DE,11,10,,,,,DE,https://azjob.work/company/trivago
-Flexport,logistics,US,131,9,28,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,US NL MX IT DE BR AU PL BE ES DK IE,https://azjob.work/company/flexport
-Bursonglobalcareers,,,9,9,,,,,FR NL,https://azjob.work/company/bursonglobalcareers
-Kairos Project,,,9,9,,,,,,https://azjob.work/company/kairos-project
-Decathlontechnology,,,8,8,,,,,FR,https://azjob.work/company/decathlontechnology
-Jobgether,,,8,8,,,,,CH FR NL,https://azjob.work/company/jobgether
-Databricks,software,US,583,7,337,2025,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,US GB NL DE AU CA RS FR SE CH DK CR,https://azjob.work/company/databricks
-Bridgebio,,,7,7,,,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,CH,https://azjob.work/company/bridgebio
-Cynlr,,,7,7,,,,,CH,https://azjob.work/company/cynlr
-dnata B.V.,,,7,7,,,,,NL,https://azjob.work/company/dnata-b-v
-N8N,software,DE,7,7,,,,,DE,https://azjob.work/company/n8n
-Notion,software,US,83,6,23,2025,,,US IE FR GB DE AU,https://azjob.work/company/notion
-Ogilvy,,,6,6,4,2025,,,GB NL,https://azjob.work/company/ogilvy
-Dryft,,,6,6,,,,,DE,https://azjob.work/company/dryft
-EverAI,,,6,6,,,,,NL FR,https://azjob.work/company/everai
-Le Fourgon,,,6,6,,,,,FR,https://azjob.work/company/le-fourgon
-Qonto,fintech,FR,6,6,,,,,FR DE,https://azjob.work/company/qonto
-Adaptyv,,,5,5,,,,,CH,https://azjob.work/company/adaptyv
-Halter,hardware,NZ,259,5,,,,,NZ US AU AR CA UY BR,https://azjob.work/company/halter
-HelloFresh,consumer,DE,72,5,,,,,US DE CA PL GB NL AU FR DK IE NZ SE,https://azjob.work/company/hellofresh
-jetbrains,,,5,5,,,yes,Skilled Worker,DE NL GB,https://azjob.work/company/jetbrains
-Mirakl - Labs,,,5,5,,,,,FR,https://azjob.work/company/mirakl-labs
-mirakllabs,,,5,5,,,,,FR,https://azjob.work/company/mirakllabs
-Payter B.V.,,,5,5,,,,,NL,https://azjob.work/company/payter-b-v
-Stealthrocketrystartup,,,5,5,,,,,DE,https://azjob.work/company/stealthrocketrystartup
-Samsara,software,US,208,4,52,2025,,,US CA GB MX DE PL NL FR,https://azjob.work/company/samsara
-Alphasense,,,4,4,3,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,GB,https://azjob.work/company/alphasense
-Doctolib,health,FR,4,4,,,,,FR DE,https://azjob.work/company/doctolib
-Eye Security,,,4,4,,,,,NL,https://azjob.work/company/eye-security
-Faculty,,,4,4,,,yes,Skilled Worker,GB,https://azjob.work/company/faculty
-Legora,,,4,4,,,,,GB,https://azjob.work/company/legora
-Lilasciences,,,4,4,,,,,GB,https://azjob.work/company/lilasciences
-Signal Processing Engineer (RF Processing & Analytics),,,4,4,,,,,FR,https://azjob.work/company/signal-processing-engineer-rf-processing-analytics
-The Exploration Company,,,4,4,,,,,DE FR,https://azjob.work/company/the-exploration-company
-Rubrik,,,3,3,106,2025,yes,Skilled Worker,GB,https://azjob.work/company/rubrik
-Airwallex,fintech,AU,241,3,9,2025,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,US GB AU NL DE FR CA NZ MX ES BR LT,https://azjob.work/company/airwallex
-Artefact,,,3,3,3,2025,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,CH FR,https://azjob.work/company/artefact
-mozilla,,,3,3,2,2025,,,,https://azjob.work/company/mozilla
-Artefactlinkedin,,,3,3,,,,,CH FR,https://azjob.work/company/artefactlinkedin
-Baringa,,,3,3,,,,,GB,https://azjob.work/company/baringa
-capco,,,3,3,,,,,,https://azjob.work/company/capco
-Excelya,,,3,3,,,,,FR,https://azjob.work/company/excelya
-Hcompany,,,3,3,,,,,FR,https://azjob.work/company/hcompany
-Joivy,,,3,3,,,,,FR,https://azjob.work/company/joivy
-Koninklijk Nederlands Lucht- en Ruimtevaartcentrum,,,3,3,,,,,NL,https://azjob.work/company/koninklijk-nederlands-lucht-en-ruimtevaartcentrum
-Pennylane SAS,,,3,3,,,,,FR,https://azjob.work/company/pennylane-sas
-Proxima Fusion GmbH,,,3,3,,,,,CH,https://azjob.work/company/proxima-fusion-gmbh
-Quandela,,,3,3,,,,,FR,https://azjob.work/company/quandela
-Relay,,,3,3,,,yes,Skilled Worker,GB,https://azjob.work/company/relay
+Anthropic,ai,US,683,677,76,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,US GB AU DE IE FR CH CA IT ES,https://azjob.work/company/anthropic
+Verkada,hardware,US,190,149,41,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,US GB AU MX PL CA FR NZ CO BR SE,https://azjob.work/company/verkada
+Wayve,mobility,GB,113,103,29,2025,yes,Skilled Worker,US GB DE CA,https://azjob.work/company/wayve
+N8N,software,DE,38,38,,,,,DE US GB NL ES DK PL,https://azjob.work/company/n8n
+Monzo,fintech,GB,50,21,,,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,GB ES IE,https://azjob.work/company/monzo
+SwissPeak Partners GmbH,,,19,19,,,,,CH,https://azjob.work/company/swisspeak-partners-gmbh
+Yellowtail Conclusion,,,19,19,,,,,NL,https://azjob.work/company/yellowtail-conclusion
+Intonate,,,17,17,,,,,CH,https://azjob.work/company/intonate
+Brack.Alltron AG,,,15,15,,,,,CH,https://azjob.work/company/brack-alltron-ag
+N26,fintech,DE,15,15,,,,,DE ES,https://azjob.work/company/n26
+Axle Careers,,,14,14,,,,,GB FR NL,https://azjob.work/company/axle-careers
+The Exploration Company,,,14,14,,,,,DE FR,https://azjob.work/company/the-exploration-company
+Spruce,,,13,13,24,2025,,,GB,https://azjob.work/company/spruce
+Pennylane SAS,,,13,13,,,,,FR,https://azjob.work/company/pennylane-sas
+Affirm,fintech,US,117,12,92,2025,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,US CA PL GB ES,https://azjob.work/company/affirm
+Mistral.ai,,,12,12,13,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,FR GB,https://azjob.work/company/mistral-ai
+Resonance,,,12,12,,,yes,Skilled Worker,DE GB,https://azjob.work/company/resonance
+Stealth Rocketry Startup,,,12,12,,,,,DE,https://azjob.work/company/stealth-rocketry-startup
+trivago,consumer,DE,9,9,,,,,DE,https://azjob.work/company/trivago
+OpenAI,ai,US,729,8,125,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,US GB IE DE AU FR CA BR SE ES CH PL,https://azjob.work/company/openai
+Deducta,,,7,7,,,yes,Skilled Worker,GB,https://azjob.work/company/deducta
+Halter,hardware,NZ,168,7,,,,,NZ US AU AR CA BR UY,https://azjob.work/company/halter
+ADVIZEO,,,6,6,,,,,FR,https://azjob.work/company/advizeo
+Checkout.com,fintech,GB,6,6,,,,,GB FR NL,https://azjob.work/company/checkout-com
+Decathlon Technology,,,6,6,,,,,FR,https://azjob.work/company/decathlon-technology
+Eh Energy,,,6,6,,,,,CH,https://azjob.work/company/eh-energy
+Jobgether,,,6,6,,,,,FR GB CH,https://azjob.work/company/jobgether
+Perk,,,6,6,,,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,GB DE,https://azjob.work/company/perk
+Teampicnic,,,6,6,,,,,NL DE,https://azjob.work/company/teampicnic
+Conduct,,,5,5,,,yes,Skilled Worker,GB,https://azjob.work/company/conduct
+Coopers Group AG,,,5,5,,,,,CH,https://azjob.work/company/coopers-group-ag
+Frontier Health,,,5,5,,,,,GB,https://azjob.work/company/frontier-health
+MARGO,,,5,5,,,,,FR,https://azjob.work/company/margo
+Nebius,,,5,5,,,yes,Skilled Worker,NL CH,https://azjob.work/company/nebius
+Oepfelbaum IT Management AG,,,5,5,,,,,CH,https://azjob.work/company/oepfelbaum-it-management-ag
+OnTarget Communications,,,5,5,,,,,CH,https://azjob.work/company/ontarget-communications
+PRIMAGAZ,,,5,5,,,,,FR,https://azjob.work/company/primagaz
+Robin Radar,,,5,5,,,,,NL,https://azjob.work/company/robin-radar
+SFEIR,,,5,5,,,,,FR,https://azjob.work/company/sfeir
+WPP Media,,,5,5,,,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,GB CH,https://azjob.work/company/wpp-media
+Databricks,software,US,453,4,337,2025,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,US GB DE NL FR AU CA RS SE BR DK IT,https://azjob.work/company/databricks
+Rogo,,,4,4,1,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,GB FR,https://azjob.work/company/rogo
+Callista Group AG,,,4,4,,,,,CH,https://azjob.work/company/callista-group-ag
+e-selection AG,,,4,4,,,,,CH,https://azjob.work/company/e-selection-ag
+Finom,,,4,4,,,,,NL,https://azjob.work/company/finom
+Hargreaves Lansdown,,,4,4,,,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,GB,https://azjob.work/company/hargreaves-lansdown
+Hiltermann Lease BV,,,4,4,,,,,NL,https://azjob.work/company/hiltermann-lease-bv
+Legora,,,4,4,,,,,FR DE GB,https://azjob.work/company/legora
+Photoroom,ai,FR,4,4,,,,,FR,https://azjob.work/company/photoroom
+PROSTAFF Schweiz GmbH,,,4,4,,,,,CH,https://azjob.work/company/prostaff-schweiz-gmbh
+Qonto,fintech,FR,4,4,,,,,FR,https://azjob.work/company/qonto
+QuBit Consulting & Solutions AG,,,4,4,,,,,CH,https://azjob.work/company/qubit-consulting-solutions-ag
+Sentyron,,,4,4,,,,,NL,https://azjob.work/company/sentyron
+Theodo,,,4,4,,,yes,Global Business Mobility: Graduate Trainee; Global Business Mobility: Senior or Specialist Worker; Skilled Worker,FR,https://azjob.work/company/theodo
+Sony Interactive Entertainment,,,3,3,146,2025,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,GB NL,https://azjob.work/company/sony-interactive-entertainment
+Exotec,,,3,3,1,2025,,,FR,https://azjob.work/company/exotec
+adjoe,,,3,3,,,,,DE,https://azjob.work/company/adjoe
+Amsterdam Music Harbour,,,3,3,,,,,NL,https://azjob.work/company/amsterdam-music-harbour
+Berenschot Groep B.V.,,,3,3,,,,,NL,https://azjob.work/company/berenschot-groep-b-v
+Bit,,,3,3,,,,,NL,https://azjob.work/company/bit
+Bridgebio,,,3,3,,,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,NL,https://azjob.work/company/bridgebio
+Capco,,,3,3,,,,,FR,https://azjob.work/company/capco
+Dura Vermeer,,,3,3,,,,,NL,https://azjob.work/company/dura-vermeer
+Groupe Fondasol,,,3,3,,,,,FR,https://azjob.work/company/groupe-fondasol
+gympass,,,3,3,,,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,NL,https://azjob.work/company/gympass
+Hive.app,,,3,3,,,,,NL,https://azjob.work/company/hive-app
+hyperexponential,,,3,3,,,yes,Scale-up; Skilled Worker,GB,https://azjob.work/company/hyperexponential
+JACQUEMUS,,,3,3,,,,,FR,https://azjob.work/company/jacquemus
+Lexroom,,,3,3,,,,,FR,https://azjob.work/company/lexroom
+Movares,,,3,3,,,,,NL,https://azjob.work/company/movares
+Neuralconcept,,,3,3,,,,,CH,https://azjob.work/company/neuralconcept
+NEXORIA TALENT,,,3,3,,,,,FR,https://azjob.work/company/nexoria-talent
+Nsc Global,,,3,3,,,yes,Skilled Worker,CH,https://azjob.work/company/nsc-global
 Rotzinger Group,,,3,3,,,,,CH,https://azjob.work/company/rotzinger-group
-Trainline,,,3,3,,,,,GB,https://azjob.work/company/trainline
-Unit8,,,3,3,,,,,CH,https://azjob.work/company/unit8
-Vinteden,,,3,3,,,,,NL,https://azjob.work/company/vinteden
-Datadog,software,US,268,2,78,2025,,,US FR NL IE BR GB AU PT ES MX DK IT,https://azjob.work/company/datadog
-Riot Games,,,94,2,68,2025,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,US AU DE IE,https://azjob.work/company/riot-games
-Elastic,software,US,129,2,12,2025,,,US ES CA GR GB IE PT PL NO RO DE CH,https://azjob.work/company/elastic
-Bloomreach,,,2,2,11,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,FR,https://azjob.work/company/bloomreach
-Monumental,,,2,2,3,2025,,,NL,https://azjob.work/company/monumental
-Tetrascience,,,2,2,2,2025,,,DE CH,https://azjob.work/company/tetrascience
-Coder,,,2,2,1,2025,yes,Global Business Mobility: UK Expansion Worker,GB,https://azjob.work/company/coder
-Rogo,,,2,2,1,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,FR GB,https://azjob.work/company/rogo
-alago,,,2,2,,,,,DE,https://azjob.work/company/alago
-Alma31,,,2,2,,,,,FR,https://azjob.work/company/alma31
-Alta Ares,,,2,2,,,,,FR,https://azjob.work/company/alta-ares
-Biggie,,,2,2,,,,,FR,https://azjob.work/company/biggie
-Brevo,,,2,2,,,,,FR,https://azjob.work/company/brevo
-Brixio,,,2,2,,,,,FR,https://azjob.work/company/brixio
-BSI Software,,,2,2,,,,,CH,https://azjob.work/company/bsi-software
-Callista Group AG,,,2,2,,,,,CH,https://azjob.work/company/callista-group-ag
-Catawiki,,,2,2,,,,,NL,https://azjob.work/company/catawiki
-CENTREON,,,2,2,,,,,FR,https://azjob.work/company/centreon
-Checkout.com,fintech,GB,2,2,,,,,GB NL,https://azjob.work/company/checkout-com
-Climeworks,,,2,2,,,,,CH,https://azjob.work/company/climeworks
-Coreweaveu,,,2,2,,,,,GB FR,https://azjob.work/company/coreweaveu
-Cosine,,,2,2,,,,,GB,https://azjob.work/company/cosine
-cross-ING AG,,,2,2,,,,,CH,https://azjob.work/company/cross-ing-ag
+Scarlet,,,3,3,,,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,GB,https://azjob.work/company/scarlet
+two.jobs,,,3,3,,,,,CH,https://azjob.work/company/two-jobs
+Voodoo,,,3,3,,,,,FR,https://azjob.work/company/voodoo
+Wellhub,,,3,3,,,,,NL,https://azjob.work/company/wellhub
+Zoox,mobility,US,285,2,274,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,US GB,https://azjob.work/company/zoox
+Genesis,,,2,2,67,2025,yes,Skilled Worker,FR,https://azjob.work/company/genesis
+Samsara,software,US,189,2,52,2025,,,US CA GB MX DE NL FR PL,https://azjob.work/company/samsara
+Artefact,,,2,2,3,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,CH,https://azjob.work/company/artefact
+Intercom,,,41,2,3,2025,yes,Skilled Worker,US IE GB DE AU FR BR,https://azjob.work/company/intercom
+Mozilla,,,2,2,2,2025,,,FR GB,https://azjob.work/company/mozilla
+Algolia,,,2,2,1,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,FR,https://azjob.work/company/algolia
+Prelude,,,2,2,1,2025,,,FR,https://azjob.work/company/prelude
+2501,,,2,2,,,,,FR,https://azjob.work/company/2501
+360Dialog Gmbh,,,2,2,,,,,NL,https://azjob.work/company/360dialog-gmbh
+ai-coustics,,,2,2,,,,,DE,https://azjob.work/company/ai-coustics
+Alan,health,FR,38,2,,,yes,Skilled Worker,FR BE CA ES CI,https://azjob.work/company/alan
+Amsta,,,2,2,,,,,NL,https://azjob.work/company/amsta
+BeReal,,,2,2,,,,,FR,https://azjob.work/company/bereal
+BIQH,,,2,2,,,,,NL,https://azjob.work/company/biqh
+Blocktech,,,2,2,,,,,NL,https://azjob.work/company/blocktech
+BLP Digital AG,,,2,2,,,,,CH,https://azjob.work/company/blp-digital-ag
+Bluedolphin,,,2,2,,,,,NL,https://azjob.work/company/bluedolphin
+boxinc,,,2,2,,,,,FR NL,https://azjob.work/company/boxinc
+Burson,,,2,2,,,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,NL,https://azjob.work/company/burson
+Centric,,,2,2,,,,,NL,https://azjob.work/company/centric
+Chaosindustries,,,2,2,,,,,GB,https://azjob.work/company/chaosindustries
+Cirrus,,,2,2,,,yes,Skilled Worker,GB,https://azjob.work/company/cirrus
+Cognition,,,2,2,,,,,GB,https://azjob.work/company/cognition
+Condukt,,,2,2,,,yes,Skilled Worker,GB,https://azjob.work/company/condukt
+CULINARY AGENCY,,,2,2,,,,,FR,https://azjob.work/company/culinary-agency
 Datasnipper,,,2,2,,,,,NL,https://azjob.work/company/datasnipper
-Deliveroo,consumer,GB,18,2,,,,,GB IT FR BE IE DE,https://azjob.work/company/deliveroo
-Distribusion Technologies,,,2,2,,,,,DE,https://azjob.work/company/distribusion-technologies
-Emw,,,2,2,,,,,NL,https://azjob.work/company/emw
-Enactintelligence,,,2,2,,,,,CH,https://azjob.work/company/enactintelligence
-Enpal,,,2,2,,,,,DE,https://azjob.work/company/enpal
-Fundingcircle,,,2,2,,,,,GB,https://azjob.work/company/fundingcircle
-Getscope,,,2,2,,,,,GB,https://azjob.work/company/getscope
-Globalwebindex,,,2,2,,,,,GB,https://azjob.work/company/globalwebindex
-Inautalent,,,2,2,,,,,FR,https://azjob.work/company/inautalent
-ionq,,,2,2,,,,,CH,https://azjob.work/company/ionq
-Juicebox,,,2,2,,,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,GB,https://azjob.work/company/juicebox
-Kaluza,,,2,2,,,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,GB FR,https://azjob.work/company/kaluza
-Kimchi,,,2,2,,,,,,https://azjob.work/company/kimchi
-Kraken,,,3,2,,,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,GB FR,https://azjob.work/company/kraken
-Microagi,,,2,2,,,,,CH,https://azjob.work/company/microagi
-Mirakl,software,FR,2,2,,,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,FR,https://azjob.work/company/mirakl
-Mitti,,,2,2,,,,,GB,https://azjob.work/company/mitti
-Mlabs,,,2,2,,,yes,Skilled Worker,FR NL,https://azjob.work/company/mlabs
-Muckrack,,,2,2,,,,,BG,https://azjob.work/company/muckrack
-MVRDV,,,2,2,,,,,FR NL,https://azjob.work/company/mvrdv
-Mytomorrows,,,2,2,,,,,NL,https://azjob.work/company/mytomorrows
-Optiverus,,,2,2,,,,,GB,https://azjob.work/company/optiverus
+Ddome,,,2,2,,,,,FR GB,https://azjob.work/company/ddome
+Deliveroo,consumer,GB,8,2,,,,,GB FR IT BE DE,https://azjob.work/company/deliveroo
+Doctolib,health,FR,89,2,,,,,FR DE IT NL,https://azjob.work/company/doctolib
+Eichholtz,,,2,2,,,,,NL,https://azjob.work/company/eichholtz
+Escape,,,2,2,,,yes,Skilled Worker,NL GB,https://azjob.work/company/escape
+European Dynamics,,,2,2,,,,,FR,https://azjob.work/company/european-dynamics
+Ewor,,,2,2,,,,,GB,https://azjob.work/company/ewor
+Fidigit,,,2,2,,,,,CH,https://azjob.work/company/fidigit
+GitLab,software,US,135,2,,,,,US CA GB PL AU NL IE DE BR FR ES,https://azjob.work/company/gitlab
+Graphcore,,,2,2,,,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,GB,https://azjob.work/company/graphcore
+Hubvisory,,,2,2,,,,,FR,https://azjob.work/company/hubvisory
+Information Factory,,,2,2,,,,,CH,https://azjob.work/company/information-factory
+Insify,,,2,2,,,,,NL,https://azjob.work/company/insify
+Institut Mines-Télécom,,,2,2,,,,,FR,https://azjob.work/company/institut-mines-t-l-com
+Ivcevidensia,,,2,2,,,,,GB,https://azjob.work/company/ivcevidensia
+Joko,,,2,2,,,,,FR,https://azjob.work/company/joko
+Koninklijk Nederlands Lucht- en Ruimtevaartcentrum,,,2,2,,,,,NL,https://azjob.work/company/koninklijk-nederlands-lucht-en-ruimtevaartcentrum
+Lyric,,,2,2,,,,,NL,https://azjob.work/company/lyric
+Malt,,,2,2,,,,,FR GB,https://azjob.work/company/malt
+Manygroup,,,2,2,,,,,GB,https://azjob.work/company/manygroup
+Map,,,2,2,,,yes,Skilled Worker,GB,https://azjob.work/company/map
+Mews,software,CZ,2,2,,,yes,Global Business Mobility: Graduate Trainee; Global Business Mobility: Senior or Specialist Worker; Skilled Worker,GB,https://azjob.work/company/mews
+Mimica,,,2,2,,,,,GB,https://azjob.work/company/mimica
+Mismo,,,2,2,,,,,FR,https://azjob.work/company/mismo
 Orbem,,,2,2,,,,,DE,https://azjob.work/company/orbem
-Pleo,fintech,DK,2,2,,,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,GB,https://azjob.work/company/pleo
-Raisin,fintech,DE,14,2,,,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,DE GB US ES,https://azjob.work/company/raisin
-Salonkee,,,2,2,,,,,FR CH,https://azjob.work/company/salonkee
-Sereact GmbH,,,2,2,,,,,CH,https://azjob.work/company/sereact-gmbh
-Systemiq,,,2,2,,,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,NL GB,https://azjob.work/company/systemiq
-Tacto,,,2,2,,,,,DE,https://azjob.work/company/tacto
-Tavily,,,2,2,,,,,GB NL,https://azjob.work/company/tavily
-Tebi,,,2,2,,,,,NL,https://azjob.work/company/tebi
-Thehutgroup,,,2,2,,,,,GB,https://azjob.work/company/thehutgroup
-Torchbox,,,2,2,,,yes,Skilled Worker,GB,https://azjob.work/company/torchbox
-Uforce,,,2,2,,,yes,Skilled Worker,GB,https://azjob.work/company/uforce
-Univé,,,2,2,,,,,NL,https://azjob.work/company/univ
-Vmlenterprisesolutions,,,2,2,,,,,NL,https://azjob.work/company/vmlenterprisesolutions
-Voodoo,,,2,2,,,,,FR,https://azjob.work/company/voodoo
-Waracle,,,2,2,,,yes,Skilled Worker,GB,https://azjob.work/company/waracle
-Zyngacareers,,,2,2,,,,,GB,https://azjob.work/company/zyngacareers
-Zoox,mobility,US,240,1,274,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,US GB,https://azjob.work/company/zoox
-Airbnb,consumer,US,119,1,179,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,US BR CA GB MX FR IT IE DE ES AU,https://azjob.work/company/airbnb
-Twilio,software,US,105,1,161,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,US IE GB CO CA MX ES EE BR AU,https://azjob.work/company/twilio
-Roku,,,1,1,126,2025,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,GB,https://azjob.work/company/roku
-Okta,software,US,158,1,106,2025,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,US CA AU IE GB ES DE PL UY MX FR,https://azjob.work/company/okta
-MongoDB,software,US,154,1,100,2025,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,US IE CA MX DE FR GB AU ES NL BR SE,https://azjob.work/company/mongodb
-Gen Digital,,,1,1,55,2025,,,GB,https://azjob.work/company/gen-digital
-Klaviyo,,,1,1,25,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,GB,https://azjob.work/company/klaviyo
-Udemy,,,1,1,19,2025,,,,https://azjob.work/company/udemy
-Benchling,software,US,56,1,13,2025,yes,Skilled Worker,US GB CH,https://azjob.work/company/benchling
-Cribl,,,1,1,11,2025,,,,https://azjob.work/company/cribl
-Redis,,,1,1,9,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,GB,https://azjob.work/company/redis
-Sothebys,,,1,1,5,2025,,,CH,https://azjob.work/company/sothebys
-Avepoint,,,1,1,4,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,GB,https://azjob.work/company/avepoint
-LangChain,,,1,1,4,2025,,,GB,https://azjob.work/company/langchain
-9Fin,,,1,1,3,2025,yes,Skilled Worker,GB,https://azjob.work/company/9fin
-intercom,,,1,1,3,2025,yes,Skilled Worker,DE,https://azjob.work/company/intercom
-Vercel,,,26,1,3,2025,yes,Skilled Worker,US GB AU DE,https://azjob.work/company/vercel
-Honeycomb,,,1,1,2,2025,,,,https://azjob.work/company/honeycomb
+Oviva,,,2,2,,,yes,Skilled Worker,CH,https://azjob.work/company/oviva
+Paddle,fintech,GB,9,2,,,,,GB,https://azjob.work/company/paddle
+Priva,,,2,2,,,,,NL,https://azjob.work/company/priva
+Prudentia Sciences,,,2,2,,,,,CH,https://azjob.work/company/prudentia-sciences
+Resilience Care,,,2,2,,,,,FR,https://azjob.work/company/resilience-care
+Rivia,,,2,2,,,yes,Skilled Worker,CH,https://azjob.work/company/rivia
+Scholarrock,,,2,2,,,,,CH,https://azjob.work/company/scholarrock
+Schubergphilis,,,2,2,,,,,NL,https://azjob.work/company/schubergphilis
+Secheron S Dot A,,,2,2,,,,,CH,https://azjob.work/company/secheron-s-dot-a
+Skin Analytics,,,2,2,,,yes,Skilled Worker,GB,https://azjob.work/company/skin-analytics
+Sonarsource,,,2,2,,,yes,Skilled Worker,CH GB,https://azjob.work/company/sonarsource
+Spacexglobal,,,2,2,,,,,GB,https://azjob.work/company/spacexglobal
+Sport Alliance GmbH,,,2,2,,,,,GB,https://azjob.work/company/sport-alliance-gmbh
+Supercell,,,2,2,,,yes,Skilled Worker,GB,https://azjob.work/company/supercell
+True Talent Solutions Partners,,,2,2,,,,,GB,https://azjob.work/company/true-talent-solutions-partners
+Vinci,,,2,2,,,,,FR,https://azjob.work/company/vinci
+Vinteden,,,2,2,,,,,NL,https://azjob.work/company/vinteden
+væridion,,,2,2,,,,,NL,https://azjob.work/company/v-ridion
+Wavestone Germany AG,,,2,2,,,,,CH,https://azjob.work/company/wavestone-germany-ag
+We Are Social 1,,,2,2,,,,,FR,https://azjob.work/company/we-are-social-1
+Whitevision B.V.,,,2,2,,,,,NL,https://azjob.work/company/whitevision-b-v
+Airbnb,consumer,US,115,1,179,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,US CA FR GB BR IT ES MX DE IE AU CO,https://azjob.work/company/airbnb
+Robinhood,fintech,US,175,1,128,2025,,,US CA GB LU LT SI,https://azjob.work/company/robinhood
+Riot Games,,,90,1,68,2025,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,US AU IE ES DE GB,https://azjob.work/company/riot-games
+Sophos,,,1,1,48,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,GB,https://azjob.work/company/sophos
+Flexport,logistics,US,124,1,28,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,US NL MX BE BR FR DE CA AU ES GB PL,https://azjob.work/company/flexport
+UiPath,,,1,1,28,2025,yes,Skilled Worker,GB,https://azjob.work/company/uipath
+Notion,software,US,93,1,23,2025,,,US IE FR GB DE AU,https://azjob.work/company/notion
+Elastic,software,US,119,1,12,2025,,,US ES CA GR GB PT PL IE DE CH NO RO,https://azjob.work/company/elastic
+Imanage,,,1,1,11,2025,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,GB,https://azjob.work/company/imanage
+Airwallex,fintech,AU,271,1,9,2025,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,US GB AU ES CA DE NL FR LT NZ MX SE,https://azjob.work/company/airwallex
+Clickhouse,,,152,1,9,2025,,,US DE NL GB CA FR AU ES SE MX,https://azjob.work/company/clickhouse
+Ouster,,,1,1,9,2025,yes,Skilled Worker,,https://azjob.work/company/ouster
+Chowbus,consumer,US,86,1,7,2025,,,US CA,https://azjob.work/company/chowbus
+Replit,,,1,1,5,2025,,,GB,https://azjob.work/company/replit
+Alphasense,,,1,1,3,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,GB,https://azjob.work/company/alphasense
+Zip,,,1,1,3,2025,,,FR,https://azjob.work/company/zip
+Bazaarvoice,,,1,1,2,2025,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,GB,https://azjob.work/company/bazaarvoice
+Hiya,,,1,1,2,2025,,,GB,https://azjob.work/company/hiya
+Marble,,,1,1,2,2025,yes,Skilled Worker,FR,https://azjob.work/company/marble
 Rox Data Corp,,,1,1,2,2025,,,GB,https://azjob.work/company/rox-data-corp
-Telnyx,,,1,1,2,2025,yes,Skilled Worker,GB,https://azjob.work/company/telnyx
-Archimed,,,1,1,1,2025,,,CH,https://azjob.work/company/archimed
-Auterion,,,2,1,1,2025,,,CH,https://azjob.work/company/auterion
-Axon,,,1,1,1,2025,,,GB,https://azjob.work/company/axon
-Crisp,,,1,1,1,2025,,,NL,https://azjob.work/company/crisp
-Deepgram,,,1,1,1,2025,,,GB,https://azjob.work/company/deepgram
+Sitecore,,,1,1,2,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,GB,https://azjob.work/company/sitecore
 Docker,,,1,1,1,2025,,,GB,https://azjob.work/company/docker
-ElevenLabs,ai,US,122,1,1,2025,,,US GB SE PL MX AR DE AU ES CL,https://azjob.work/company/elevenlabs
-Exotec,,,1,1,1,2025,,,FR,https://azjob.work/company/exotec
-Hi,,,1,1,1,2025,yes,Skilled Worker,FR,https://azjob.work/company/hi
-Mollie,,,1,1,1,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,NL,https://azjob.work/company/mollie
-Niantic Spatial,,,1,1,1,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,GB,https://azjob.work/company/niantic-spatial
-Radiant,,,1,1,1,2025,,,GB,https://azjob.work/company/radiant
-TRM Labs,,,1,1,1,2025,yes,Skilled Worker,GB,https://azjob.work/company/trm-labs
-Verve,,,1,1,1,2025,,,GB,https://azjob.work/company/verve
-4lu44n1n37w012k,,,1,1,,,,,DE,https://azjob.work/company/4lu44n1n37w012k
-84674Th44Metrea9999,,,1,1,,,,,GB,https://azjob.work/company/84674th44metrea9999
-Adyen,fintech,NL,12,1,,,,,US NL DE GB BR FR ES SE AU CA MX IT,https://azjob.work/company/adyen
-AFS Group B.V.,,,1,1,,,,,NL,https://azjob.work/company/afs-group-b-v
-Aiven36,,,1,1,,,,,FR,https://azjob.work/company/aiven36
-Alloy,,,1,1,,,yes,Skilled Worker,GB,https://azjob.work/company/alloy
+Inizio,,,1,1,1,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,GB,https://azjob.work/company/inizio
+Jellyfish,,,1,1,1,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,FR,https://azjob.work/company/jellyfish
+MOVU,,,1,1,1,2025,,,CH,https://azjob.work/company/movu
+Talos Trading,,,1,1,1,2025,yes,Skilled Worker,US,https://azjob.work/company/talos-trading
+433,,,1,1,,,,,NL,https://azjob.work/company/433
+adesso Netherlands,,,1,1,,,,,NL,https://azjob.work/company/adesso-netherlands
+ALARA GROUP,,,1,1,,,,,FR,https://azjob.work/company/alara-group
+Alltrails,,,1,1,,,,,FR,https://azjob.work/company/alltrails
+Aloyoga,,,1,1,,,,,GB,https://azjob.work/company/aloyoga
 Amo,,,1,1,,,,,FR,https://azjob.work/company/amo
-Ampelmann Operations B.V.,,,1,1,,,,,NL,https://azjob.work/company/ampelmann-operations-b-v
-Andurilindustries,,,1,1,,,,,AU,https://azjob.work/company/andurilindustries
-Ankar,,,1,1,,,yes,Skilled Worker,GB,https://azjob.work/company/ankar
-Anton Robotics,,,1,1,,,,,DE,https://azjob.work/company/anton-robotics
-Applike Group,,,1,1,,,,,DE,https://azjob.work/company/applike-group
+Anybotics,,,1,1,,,,,CH,https://azjob.work/company/anybotics
+Applied,,,1,1,,,,,GB,https://azjob.work/company/applied
 Aptura,,,1,1,,,yes,Skilled Worker,GB,https://azjob.work/company/aptura
-Arkane Cloud,,,1,1,,,,,FR,https://azjob.work/company/arkane-cloud
-Artefactjobs,,,1,1,,,,,FR,https://azjob.work/company/artefactjobs
-Augustus,,,1,1,,,,,DE,https://azjob.work/company/augustus
-Backmarket,,,1,1,,,,,FR,https://azjob.work/company/backmarket
-Bakerhicks,,,1,1,,,,,,https://azjob.work/company/bakerhicks
-Banyansoftware,,,1,1,,,,,GB,https://azjob.work/company/banyansoftware
+Armadin,,,1,1,,,,,GB,https://azjob.work/company/armadin
+Athora Netherlands,,,1,1,,,,,NL,https://azjob.work/company/athora-netherlands
+AV Werving & Selectie,,,1,1,,,,,NL,https://azjob.work/company/av-werving-selectie
+Aveniq AG,,,1,1,,,,,CH,https://azjob.work/company/aveniq-ag
+AZURREO,,,1,1,,,,,FR,https://azjob.work/company/azurreo
+Bigblue,,,1,1,,,,,FR,https://azjob.work/company/bigblue
 Bjak,,,1,1,,,,,CH,https://azjob.work/company/bjak
-Black Semiconductor GmbH,,,1,1,,,,,NL,https://azjob.work/company/black-semiconductor-gmbh
-Bluerock TMS,,,1,1,,,,,NL,https://azjob.work/company/bluerock-tms
-Boomilp,,,1,1,,,,,,https://azjob.work/company/boomilp
-boxinc,,,1,1,,,,,DE,https://azjob.work/company/boxinc
-Cartesia,,,1,1,,,,,GB,https://azjob.work/company/cartesia
-Cascination Ag,,,1,1,,,,,CH,https://azjob.work/company/cascination-ag
-Catonetworks,,,1,1,,,,,FR,https://azjob.work/company/catonetworks
-Checkatrade,,,1,1,,,,,GB,https://azjob.work/company/checkatrade
-Cloudscaler,,,1,1,,,,,GB,https://azjob.work/company/cloudscaler
-CM.com,,,1,1,,,,,FR,https://azjob.work/company/cm-com
-Conduct,,,1,1,,,yes,Skilled Worker,GB,https://azjob.work/company/conduct
-Constructor Labs,,,1,1,,,,,GB,https://azjob.work/company/constructor-labs
-Cordaan,,,1,1,,,,,NL,https://azjob.work/company/cordaan
-Creandum,,,1,1,,,,,GB,https://azjob.work/company/creandum
+Black Forest Labs,,,1,1,,,,,CH,https://azjob.work/company/black-forest-labs
+Bring! Labs AG,,,1,1,,,,,CH,https://azjob.work/company/bring-labs-ag
+bunq,,,1,1,,,,,NL,https://azjob.work/company/bunq
+Castrol,,,1,1,,,,,GB,https://azjob.work/company/castrol
+CBRE Global Workplace Solutions,,,1,1,,,,,NL,https://azjob.work/company/cbre-global-workplace-solutions
+CCS Connects,,,1,1,,,,,NL,https://azjob.work/company/ccs-connects
+CESI,,,1,1,,,,,FR,https://azjob.work/company/cesi
+CFGI,,,1,1,,,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,GB,https://azjob.work/company/cfgi
+Clearbank,,,1,1,,,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,NL,https://azjob.work/company/clearbank
+Clearscoretechnologylimited,,,1,1,,,,,GB,https://azjob.work/company/clearscoretechnologylimited
+Cloudfactory,,,1,1,,,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,FR,https://azjob.work/company/cloudfactory
+Coda,,,1,1,,,,,NL,https://azjob.work/company/coda
+Comtest Engineering,,,1,1,,,,,NL,https://azjob.work/company/comtest-engineering
+CONCAPE,,,1,1,,,,,CH,https://azjob.work/company/concape
+coni+partner AG,,,1,1,,,,,CH,https://azjob.work/company/coni-partner-ag
+Contentsquare,,,1,1,,,yes,Skilled Worker,GB,https://azjob.work/company/contentsquare
+Contentstack,,,1,1,,,,,NL,https://azjob.work/company/contentstack
+Coreweaveu,,,1,1,,,,,NL,https://azjob.work/company/coreweaveu
+Corti,,,1,1,,,yes,Skilled Worker,GB,https://azjob.work/company/corti
+Cradlebio,,,1,1,,,,,CH,https://azjob.work/company/cradlebio
 Crytek,,,1,1,,,,,DE,https://azjob.work/company/crytek
-Cxg,,,1,1,,,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,FR,https://azjob.work/company/cxg
-DeepHealth,,,1,1,,,,,FR,https://azjob.work/company/deephealth
-DeepJudge,,,1,1,,,,,CH,https://azjob.work/company/deepjudge
+Cuspai,,,1,1,,,,,NL,https://azjob.work/company/cuspai
+Customs Support Group,,,1,1,,,,,NL,https://azjob.work/company/customs-support-group
+CXG,,,1,1,,,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,FR,https://azjob.work/company/cxg
+Cyclomedia Technology,,,1,1,,,,,NL,https://azjob.work/company/cyclomedia-technology
+Datenna BV,,,1,1,,,,,NL,https://azjob.work/company/datenna-bv
+Deepsetai,,,1,1,,,,,DE,https://azjob.work/company/deepsetai
+demicon GmbH,,,1,1,,,yes,Skilled Worker,FR,https://azjob.work/company/demicon-gmbh
 Destinusgroup,,,1,1,,,,,CH,https://azjob.work/company/destinusgroup
-diligentcorporation,,,1,1,,,,,GB,https://azjob.work/company/diligentcorporation
+Dotfile,,,1,1,,,,,FR,https://azjob.work/company/dotfile
+DPG Media,,,1,1,,,,,NL,https://azjob.work/company/dpg-media
 Dualentry,,,1,1,,,,,GB,https://azjob.work/company/dualentry
+Dust,,,1,1,,,,,FR,https://azjob.work/company/dust
 ecosio,,,1,1,,,,,AT,https://azjob.work/company/ecosio
-Edl Consulting,,,1,1,,,,,CH,https://azjob.work/company/edl-consulting
-Emidat GmbH,,,1,1,,,,,DE,https://azjob.work/company/emidat-gmbh
-Enjins,,,1,1,,,,,NL,https://azjob.work/company/enjins
-Epicgames,,,1,1,,,,,GB,https://azjob.work/company/epicgames
-Ethon,,,1,1,,,,,CH,https://azjob.work/company/ethon
-Fal Ai,,,1,1,,,,,,https://azjob.work/company/fal-ai
-Famly,,,1,1,,,yes,Skilled Worker,GB,https://azjob.work/company/famly
-Fastned,,,1,1,,,yes,Skilled Worker,NL,https://azjob.work/company/fastned
+Enact Intelligence,,,1,1,,,,,CH,https://azjob.work/company/enact-intelligence
+Encord,,,1,1,,,,,GB,https://azjob.work/company/encord
+Ernst Welti AG,,,1,1,,,,,CH,https://azjob.work/company/ernst-welti-ag
+Exa,,,1,1,,,yes,Skilled Worker,CH,https://azjob.work/company/exa
+Excellent Go4,,,1,1,,,,,CH,https://azjob.work/company/excellent-go4
+Exeon Analytics,,,1,1,,,,,CH,https://azjob.work/company/exeon-analytics
+Experiencegift,,,1,1,,,,,NL,https://azjob.work/company/experiencegift
+Extrahopnetworks,,,1,1,,,,,,https://azjob.work/company/extrahopnetworks
+Eye Security,,,1,1,,,,,NL,https://azjob.work/company/eye-security
+Fanvue.com,,,1,1,,,,,GB,https://azjob.work/company/fanvue-com
+Feedbackfruits,,,1,1,,,,,NL,https://azjob.work/company/feedbackfruits
+FenX AG,,,1,1,,,,,CH,https://azjob.work/company/fenx-ag
+Finagra,,,1,1,,,,,NL,https://azjob.work/company/finagra
+Fioneer,,,1,1,,,,,DE,https://azjob.work/company/fioneer
+Fireworks,,,1,1,,,,,GB,https://azjob.work/company/fireworks
 Flagship Amsterdam,,,1,1,,,,,NL,https://azjob.work/company/flagship-amsterdam
-Flinn,,,1,1,,,,,FR,https://azjob.work/company/flinn
-Flora Food Group,,,1,1,,,,,NL,https://azjob.work/company/flora-food-group
-Fonoa,,,1,1,,,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,GB,https://azjob.work/company/fonoa
-Formmed 1,,,1,1,,,,,CH,https://azjob.work/company/formmed-1
-Fuseenergy,,,1,1,,,,,FR,https://azjob.work/company/fuseenergy
-GAC,,,1,1,,,,,GB,https://azjob.work/company/gac
-Genetec Inc,,,1,1,,,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,FR,https://azjob.work/company/genetec-inc
-Gigaton,,,1,1,,,yes,Skilled Worker,GB,https://azjob.work/company/gigaton
-GitLab,software,US,172,1,,,,,CA US GB IE AU DE BR FR NL AT PL,https://azjob.work/company/gitlab
-Gladia,,,1,1,,,,,FR,https://azjob.work/company/gladia
-Granola,,,1,1,,,yes,Skilled Worker,GB,https://azjob.work/company/granola
-Handpicked,,,1,1,,,,,NL,https://azjob.work/company/handpicked
-Healf,,,1,1,,,,,GB,https://azjob.work/company/healf
-Hudl,,,1,1,,,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,GB,https://azjob.work/company/hudl
-idnow,,,1,1,,,yes,Skilled Worker,FR,https://azjob.work/company/idnow
-incident.io,,,1,1,,,,,GB,https://azjob.work/company/incident-io
-Intercept,,,1,1,,,,,NL,https://azjob.work/company/intercept
-Intus Workforce Solutions B.V.,,,1,1,,,,,NO,https://azjob.work/company/intus-workforce-solutions-b-v
-Job offers ID-ware,,,1,1,,,,,NL,https://azjob.work/company/job-offers-id-ware
-Joko,,,1,1,,,,,FR,https://azjob.work/company/joko
-Junior AI,,,1,1,,,yes,Skilled Worker,GB,https://azjob.work/company/junior-ai
-Junior Data Scientist - Downstream Demand Forecast - Value Chain ...,,,1,1,,,,,FR,https://azjob.work/company/junior-data-scientist-downstream-demand-forecast-value-chain
-Karl Lagerfeld,,,1,1,,,,,NL,https://azjob.work/company/karl-lagerfeld
-Kayak,,,1,1,,,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,CH,https://azjob.work/company/kayak
-Keyfactorinc,,,1,1,,,,,DE,https://azjob.work/company/keyfactorinc
-Laka,,,1,1,,,yes,Skilled Worker,FR,https://azjob.work/company/laka
-Learned,,,1,1,,,,,NL,https://azjob.work/company/learned
-Ledger,,,1,1,,,yes,Skilled Worker,FR,https://azjob.work/company/ledger
-LemFi,fintech,NG,15,1,,,,,GB US IE IT CA FR,https://azjob.work/company/lemfi
-Lendable,,,1,1,,,yes,Skilled Worker,GB,https://azjob.work/company/lendable
-Lengow,,,1,1,,,,,FR,https://azjob.work/company/lengow
-Lightspeedhq,,,1,1,,,,,GB,https://azjob.work/company/lightspeedhq
-Lilt Corporate,,,1,1,,,,,GB,https://azjob.work/company/lilt-corporate
-Limbic,,,1,1,,,yes,Skilled Worker,GB,https://azjob.work/company/limbic
-LOGEX,,,1,1,,,,,NL,https://azjob.work/company/logex
+Focused,,,1,1,,,yes,Skilled Worker,DE,https://azjob.work/company/focused
+Form3,,,1,1,,,yes,Skilled Worker,GB,https://azjob.work/company/form3
+Forwardnetworks,,,1,1,,,,,GB,https://azjob.work/company/forwardnetworks
+Ganda Business Solutions Ltd.,,,1,1,,,,,CH,https://azjob.work/company/ganda-business-solutions-ltd
+Geordie AI,,,1,1,,,yes,Skilled Worker,GB,https://azjob.work/company/geordie-ai
+Getscope,,,1,1,,,,,GB,https://azjob.work/company/getscope
+Global Reporting Initiative,,,1,1,,,,,NL,https://azjob.work/company/global-reporting-initiative
+GOWAGO AG,,,1,1,,,,,CH,https://azjob.work/company/gowago-ag
+GreenFlux,,,1,1,,,,,NL,https://azjob.work/company/greenflux
+Hcompany,,,1,1,,,,,GB FR,https://azjob.work/company/hcompany
+HelloFresh,consumer,DE,32,1,,,,,US CA DE AU NL GB PL FR DK IE SE NZ,https://azjob.work/company/hellofresh
+HEMERIA,,,1,1,,,,,FR,https://azjob.work/company/hemeria
+Hightouch Inc,,,1,1,,,,,GB,https://azjob.work/company/hightouch-inc
+Hirehire,,,1,1,,,,,GB,https://azjob.work/company/hirehire
+HomeOfficeClub.ch,,,1,1,,,,,CH,https://azjob.work/company/homeofficeclub-ch
+Hotel De L'Europe B.V.,,,1,1,,,,,NL,https://azjob.work/company/hotel-de-l-europe-b-v
+Hsogroupbv,,,1,1,,,,,NL,https://azjob.work/company/hsogroupbv
+INCO GROUP,,,1,1,,,,,FR,https://azjob.work/company/inco-group
+INTESCIA GROUP,,,1,1,,,,,FR,https://azjob.work/company/intescia-group
+iwoca,,,1,1,,,yes,Skilled Worker,GB,https://azjob.work/company/iwoca
+Jua,,,1,1,,,,,CH,https://azjob.work/company/jua
+Keyfactorinc,,,1,1,,,,,GB,https://azjob.work/company/keyfactorinc
+Kinly,,,1,1,,,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,GB,https://azjob.work/company/kinly
+Kpler,,,1,1,,,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,GB,https://azjob.work/company/kpler
+Leovegasgroup,,,1,1,,,,,GB,https://azjob.work/company/leovegasgroup
+Lightspeedhq,,,1,1,,,,,NL,https://azjob.work/company/lightspeedhq
+Lithosquare,,,1,1,,,,,FR,https://azjob.work/company/lithosquare
+Localstack,,,1,1,,,,,GB,https://azjob.work/company/localstack
 Lovable,,,1,1,,,yes,Skilled Worker,GB,https://azjob.work/company/lovable
 Lucis,,,1,1,,,,,FR,https://azjob.work/company/lucis
-Lyric,,,1,1,,,,,,https://azjob.work/company/lyric
-Malt,,,1,1,,,,,FR,https://azjob.work/company/malt
-Manex AI GmbH,,,1,1,,,,,DE,https://azjob.work/company/manex-ai-gmbh
-Meetdavis,,,1,1,,,,,FR,https://azjob.work/company/meetdavis
-Meiragtx,,,1,1,,,,,GB,https://azjob.work/company/meiragtx
-Monzoreferrals,,,1,1,,,,,GB,https://azjob.work/company/monzoreferrals
-MoonPay,,,1,1,,,yes,Skilled Worker,GB,https://azjob.work/company/moonpay
-Morpho,,,1,1,,,,,FR,https://azjob.work/company/morpho
-Nabla,,,1,1,,,,,FR,https://azjob.work/company/nabla
-Namespace,,,1,1,,,,,CH,https://azjob.work/company/namespace
-NaroIQ,,,1,1,,,,,DE,https://azjob.work/company/naroiq
-Neudata,,,1,1,,,yes,Skilled Worker,GB,https://azjob.work/company/neudata
-Nooxit GmbH,,,1,1,,,,,DE,https://azjob.work/company/nooxit-gmbh
-Norit,,,1,1,,,yes,Skilled Worker,NL,https://azjob.work/company/norit
-Novar Nederland BV,,,1,1,,,,,FR,https://azjob.work/company/novar-nederland-bv
-Nuvei,,,1,1,,,yes,Skilled Worker,NL,https://azjob.work/company/nuvei
-Odyssey Hotel Group,,,1,1,,,,,NL,https://azjob.work/company/odyssey-hotel-group
+Luware,,,1,1,,,,,CH,https://azjob.work/company/luware
+Manometric,,,1,1,,,,,NL,https://azjob.work/company/manometric
+Miebach Consulting GmbH,,,1,1,,,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,CH,https://azjob.work/company/miebach-consulting-gmbh
+Mindpeak,,,1,1,,,,,DE,https://azjob.work/company/mindpeak
+mirakllabs,,,1,1,,,,,FR,https://azjob.work/company/mirakllabs
+Moneybox,,,1,1,,,,,GB,https://azjob.work/company/moneybox
+Motherduck,,,1,1,,,,,NL,https://azjob.work/company/motherduck
+Mytomorrows,,,1,1,,,,,NL,https://azjob.work/company/mytomorrows
+Nubank,fintech,BR,1,1,,,,,CH,https://azjob.work/company/nubank
+Octopus Energy Group,,,1,1,,,,,GB,https://azjob.work/company/octopus-energy-group
+Odysseyml,,,1,1,,,,,GB,https://azjob.work/company/odysseyml
 Omegga,,,1,1,,,,,DE,https://azjob.work/company/omegga
+Omnilex,,,1,1,,,,,CH,https://azjob.work/company/omnilex
+onecampaign,,,1,1,,,,,FR,https://azjob.work/company/onecampaign
+onetrust,,,1,1,,,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,FR,https://azjob.work/company/onetrust
+Onhires,,,1,1,,,,,GB,https://azjob.work/company/onhires
+Opencast,,,1,1,,,yes,Skilled Worker,GB,https://azjob.work/company/opencast
+Optiverus,,,1,1,,,,,NL,https://azjob.work/company/optiverus
+P1 Travel,,,1,1,,,,,NL,https://azjob.work/company/p1-travel
 Parallel,,,1,1,,,,,FR,https://azjob.work/company/parallel
+Partly.com,,,1,1,,,,,GB,https://azjob.work/company/partly-com
 Peec AI,,,1,1,,,,,DE,https://azjob.work/company/peec-ai
-Pertemps ERP,,,1,1,,,,,DE,https://azjob.work/company/pertemps-erp
-Phlair,,,1,1,,,,,DE,https://azjob.work/company/phlair
-Pigment,,,1,1,,,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,FR,https://azjob.work/company/pigment
-Pingidentity,,,1,1,,,,,AU,https://azjob.work/company/pingidentity
-plancraft,,,1,1,,,,,DE,https://azjob.work/company/plancraft
-praxipal,,,1,1,,,,,GB,https://azjob.work/company/praxipal
-prefix.dev GmbH,,,1,1,,,,,DE,https://azjob.work/company/prefix-dev-gmbh
-ProcJet,,,1,1,,,,,GB,https://azjob.work/company/procjet
-Prosus,,,1,1,,,,,NL,https://azjob.work/company/prosus
+Pelico,,,1,1,,,,,FR,https://azjob.work/company/pelico
+Philos & Partners Ltd.,,,1,1,,,,,CH,https://azjob.work/company/philos-partners-ltd
+Plentific,,,1,1,,,yes,Skilled Worker; Scale-up,GB,https://azjob.work/company/plentific
+Pragmatike,,,1,1,,,,,FR,https://azjob.work/company/pragmatike
+Prima,,,1,1,,,yes,Skilled Worker,GB,https://azjob.work/company/prima
+Profound,,,1,1,,,,,GB,https://azjob.work/company/profound
+Propellerhead,,,1,1,,,,,DE,https://azjob.work/company/propellerhead
+Proxima Fusion GmbH,,,1,1,,,,,CH,https://azjob.work/company/proxima-fusion-gmbh
+Qualinx,,,1,1,,,,,NL,https://azjob.work/company/qualinx
+Quandela,,,1,1,,,,,FR,https://azjob.work/company/quandela
 Quantware,,,1,1,,,,,NL,https://azjob.work/company/quantware
-Ravio,,,1,1,,,yes,Skilled Worker,GB,https://azjob.work/company/ravio
-Recraft,,,1,1,,,yes,Skilled Worker,GB,https://azjob.work/company/recraft
-Resolvetosavelives,,,1,1,,,,,US,https://azjob.work/company/resolvetosavelives
-Resonance,,,1,1,,,yes,Skilled Worker,GB,https://azjob.work/company/resonance
-Rivia,,,1,1,,,yes,Skilled Worker,CH,https://azjob.work/company/rivia
-Robin Radar,,,1,1,,,,,NL,https://azjob.work/company/robin-radar
-Ryftpay,,,1,1,,,,,GB,https://azjob.work/company/ryftpay
-Rzr,,,1,1,,,,,GB,https://azjob.work/company/rzr
-scaleai,,,1,1,,,,,GB,https://azjob.work/company/scaleai
-Sentinellabs,,,1,1,,,,,,https://azjob.work/company/sentinellabs
-Sentry,,,41,1,,,yes,Skilled Worker,US CA AT NL,https://azjob.work/company/sentry
-Sezane 3,,,1,1,,,,,FR,https://azjob.work/company/sezane-3
-Siena,,,1,1,,,,,GB,https://azjob.work/company/siena
+Rail Innovators Group,,,1,1,,,,,NL,https://azjob.work/company/rail-innovators-group
+Reflet Digital,,,1,1,,,,,CH,https://azjob.work/company/reflet-digital
+Rentman,,,1,1,,,,,NL,https://azjob.work/company/rentman
+Riverkin,,,1,1,,,,,CH,https://azjob.work/company/riverkin
+RobCo,,,1,1,,,,,DE,https://azjob.work/company/robco
+Saga,,,1,1,,,yes,Skilled Worker,NL,https://azjob.work/company/saga
+Sayari,,,1,1,,,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,GB,https://azjob.work/company/sayari
+Schonfeld,,,1,1,,,,,GB,https://azjob.work/company/schonfeld
+Sennasearch Recruitment,,,1,1,,,,,NL,https://azjob.work/company/sennasearch-recruitment
+Sentinellabs,,,1,1,,,,,NL,https://azjob.work/company/sentinellabs
+Sharpist GmbH,,,1,1,,,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,DE,https://azjob.work/company/sharpist-gmbh
 Singu,,,1,1,,,,,GB,https://azjob.work/company/singu
-Skin Analytics,,,1,1,,,yes,Skilled Worker,GB,https://azjob.work/company/skin-analytics
-Sogeclair,,,1,1,,,,,FR,https://azjob.work/company/sogeclair
-Sonarsource,,,1,1,,,yes,Skilled Worker,CH,https://azjob.work/company/sonarsource
-Stacks,,,1,1,,,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,GB,https://azjob.work/company/stacks
-Summittherapeutics,,,1,1,,,,,GB,https://azjob.work/company/summittherapeutics
-SumUp,fintech,GB,125,1,,,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,GB IT DE BR FR BG ES IE CL US LT NL,https://azjob.work/company/sumup
-Supercell,,,1,1,,,yes,Skilled Worker,GB,https://azjob.work/company/supercell
-Swisscom,,,1,1,,,,,NL,https://azjob.work/company/swisscom
-Synthesia,ai,GB,1,1,,,yes,Skilled Worker,FR,https://azjob.work/company/synthesia
-Taketwo,,,1,1,,,,,GB,https://azjob.work/company/taketwo
-Teampicnic,,,1,1,,,,,NL,https://azjob.work/company/teampicnic
-thenewyorktimes,,,1,1,,,,,GB,https://azjob.work/company/thenewyorktimes
-Think Cell,,,1,1,,,,,,https://azjob.work/company/think-cell
-thinkcellsoftware,,,1,1,,,,,,https://azjob.work/company/thinkcellsoftware
+Skynrg,,,1,1,,,,,NL,https://azjob.work/company/skynrg
+soficonv,,,1,1,,,,,GB,https://azjob.work/company/soficonv
+Stichting GGZ inGeest,,,1,1,,,,,NL,https://azjob.work/company/stichting-ggz-ingeest
+Stratos,,,1,1,,,yes,Skilled Worker,GB,https://azjob.work/company/stratos
+sumologic,,,1,1,,,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,AU,https://azjob.work/company/sumologic
+SumUp,fintech,GB,102,1,,,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,GB IT FR DE BR IE ES BG CL AT FI BE,https://azjob.work/company/sumup
+Sunrise Group,,,1,1,,,,,FR,https://azjob.work/company/sunrise-group
+Sunrock Investments B.V.,,,1,1,,,,,NL,https://azjob.work/company/sunrock-investments-b-v
+Superhuman,,,1,1,,,,,DE,https://azjob.work/company/superhuman
+Swile,,,1,1,,,,,FR,https://azjob.work/company/swile
+Tailscale,,,1,1,,,,,GB,https://azjob.work/company/tailscale
+Tandem Health,,,1,1,,,,,NL,https://azjob.work/company/tandem-health
+Techary,,,1,1,,,yes,Scale-up; Skilled Worker,NL,https://azjob.work/company/techary
+Tellent,,,1,1,,,,,NL,https://azjob.work/company/tellent
+The Sharing Group,,,1,1,,,,,NL,https://azjob.work/company/the-sharing-group
 Thought Machine,,,1,1,,,yes,Skilled Worker,GB,https://azjob.work/company/thought-machine
-Tide,fintech,GB,3,1,,,,,GB BG LT DE RS FR LU,https://azjob.work/company/tide
-Transmutex,,,1,1,,,,,CH,https://azjob.work/company/transmutex
-Transparent Hiring,,,1,1,,,,,DE,https://azjob.work/company/transparent-hiring
-True Talent Solutions Partners,,,1,1,,,,,GB,https://azjob.work/company/true-talent-solutions-partners
-Valsoft Corp,,,1,1,,,,,FR,https://azjob.work/company/valsoft-corp
-Veezu,,,1,1,,,yes,Skilled Worker,GB,https://azjob.work/company/veezu
-Vibe,,,1,1,,,yes,Charity Worker; Religious Worker; Tier 2 Ministers of Religion,FR,https://azjob.work/company/vibe
-Winthrop Technologies,,,1,1,,,,,NL,https://azjob.work/company/winthrop-technologies
-Wolt - English,,,1,1,,,,,GB,https://azjob.work/company/wolt-english
-Workwize,,,1,1,,,,,NL,https://azjob.work/company/workwize
-Wppproduction,,,1,1,,,,,GB,https://azjob.work/company/wppproduction
-Xyz Reality,,,1,1,,,yes,Skilled Worker,GB,https://azjob.work/company/xyz-reality
-Zego,,,1,1,,,,,GB,https://azjob.work/company/zego
-Zilch,,,1,1,,,yes,Skilled Worker,GB,https://azjob.work/company/zilch
-Snowflake,software,US,272,0,404,2025,,,US GB DE PL CA FR MX AU NL CH SE BR,https://azjob.work/company/snowflake
-Pinterest,consumer,US,123,0,301,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,US CA IE BR CH AR MX FR AU NL GB DE,https://azjob.work/company/pinterest
-Stripe,fintech,US,458,0,211,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,US IE CA GB MX AU RO DE FR ES PL,https://azjob.work/company/stripe
-Roblox,,,53,0,206,2025,yes,Skilled Worker,US AU NL BR GB CA,https://azjob.work/company/roblox
-SoFi,fintech,US,41,0,168,2025,,,US,https://azjob.work/company/sofi
-Coinbase,fintech,US,196,0,147,2025,,,US GB CA LU BR IE AR CY,https://azjob.work/company/coinbase
-Robinhood,fintech,US,116,0,128,2025,,,US CA GB SI LT LU,https://azjob.work/company/robinhood
-Chime,fintech,US,70,0,125,2025,yes,Skilled Worker,US,https://azjob.work/company/chime
-Lyft,consumer,US,120,0,117,2025,,,US CA MX UA,https://azjob.work/company/lyft
-Instacart,consumer,US,121,0,109,2025,,,US CA,https://azjob.work/company/instacart
-Palantir,software,US,287,0,102,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,US GB LT ES FR AU NO PL DE,https://azjob.work/company/palantir
-Spotify,consumer,US,60,0,90,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,GB US SE MX AU BR FR BE CA,https://azjob.work/company/spotify
-Reddit,consumer,US,139,0,88,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,US GB CA NL IE DE,https://azjob.work/company/reddit
-Cloudflare,software,US,1,0,87,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,PT,https://azjob.work/company/cloudflare
-Dropbox,software,US,16,0,60,2025,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,US CA PL IE AU,https://azjob.work/company/dropbox
-Scale AI,ai,US,151,0,47,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,US GB MX CA AR,https://azjob.work/company/scale-ai
-Duolingo,consumer,US,53,0,46,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,US GB,https://azjob.work/company/duolingo
-Figma,software,US,120,0,45,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,US GB DE BR FR AU,https://azjob.work/company/figma
-Gusto,fintech,US,101,0,45,2025,,,US CA,https://azjob.work/company/gusto
-Nextdoor,,,22,0,42,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,US,https://azjob.work/company/nextdoor
-Nuro,mobility,US,108,0,39,2025,,,US,https://azjob.work/company/nuro
-Asana,software,US,48,0,36,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,US CA PL IE DE SE GB,https://azjob.work/company/asana
-Gotion,mobility,CN,129,0,36,2025,,,US DE,https://azjob.work/company/gotion
-Epic Games,,,68,0,35,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,US CA BR GB RS,https://azjob.work/company/epic-games
-Plaid,fintech,US,128,0,31,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,US GB,https://azjob.work/company/plaid
-WeRide,mobility,CN,10,0,31,2025,,,US,https://azjob.work/company/weride
-Discord,consumer,US,45,0,29,2025,,,US PT,https://azjob.work/company/discord
-Brex,fintech,US,230,0,27,2025,,,US CA BR,https://azjob.work/company/brex
-XPENG,mobility,CN,21,0,27,2025,,,US MX BR,https://azjob.work/company/xpeng
-Cerebras,hardware,US,98,0,26,2025,,,US CA FI,https://azjob.work/company/cerebras
-Toast,,,200,0,26,2025,yes,Skilled Worker,US IE CA GB AU,https://azjob.work/company/toast
-Weee!,consumer,US,18,0,24,2025,yes,Skilled Worker,US,https://azjob.work/company/weee
-CoreWeave,software,US,286,0,22,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,US GB CA,https://azjob.work/company/coreweave
-Ramp,fintech,US,162,0,22,2025,yes,Skilled Worker,US GB CA,https://azjob.work/company/ramp
-Squarespace,consumer,US,25,0,22,2025,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,US IE,https://azjob.work/company/squarespace
-GenScript,biotech,CN,36,0,21,2025,,,US NL GB,https://azjob.work/company/genscript
-Quora,consumer,US,8,0,19,2025,,,US,https://azjob.work/company/quora
-NerdWallet,fintech,US,21,0,18,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,US CA,https://azjob.work/company/nerdwallet
-Together AI,ai,US,64,0,16,2025,,,US NL GB,https://azjob.work/company/together-ai
-Harvey,ai,US,314,0,14,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,US GB IE CA AU DE FR MX ES IT SE,https://azjob.work/company/harvey
-Faire,consumer,US,56,0,13,2025,,,US CA GB,https://azjob.work/company/faire
-Sierra,ai,US,156,0,11,2025,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,US GB CA ES AU DE FR,https://azjob.work/company/sierra
-Perplexity,ai,US,124,0,10,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,US RS GB DE,https://azjob.work/company/perplexity
-SHEIN,ecommerce,CN,14,0,10,2025,,,US,https://azjob.work/company/shein
-Mercury,fintech,US,76,0,9,2025,,,CA US,https://azjob.work/company/mercury
-Celonis,software,DE,48,0,7,2025,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,US DE ES GB NL FR SE DK CH IT,https://azjob.work/company/celonis
-Chowbus,consumer,US,76,0,7,2025,,,US CA,https://azjob.work/company/chowbus
-Decagon,ai,US,133,0,7,2025,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,US GB AU CA NL BR DE DK AT FR MX,https://azjob.work/company/decagon
-Wealthfront,,,24,0,6,2025,,,US,https://azjob.work/company/wealthfront
-Writer,ai,US,47,0,6,2025,yes,Skilled Worker,US GB,https://azjob.work/company/writer
-Peloton,,,38,0,5,2025,,,US PL GB,https://azjob.work/company/peloton
-Xero,software,NZ,100,0,5,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,AU CA NZ GB US ZA,https://azjob.work/company/xero
-Cockroach Labs,software,US,2,0,3,2025,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,US AU GB,https://azjob.work/company/cockroach-labs
-Midjourney,ai,US,10,0,2,2025,,,US,https://azjob.work/company/midjourney
-Modal,ai,US,2,0,2,2025,,,US SE GB,https://azjob.work/company/modal
-Rocket Lab,hardware,NZ,565,0,2,2025,,,US NZ CA DE,https://azjob.work/company/rocket-lab
-Andela,software,NG,13,0,1,2025,,,US GB,https://azjob.work/company/andela
-BYD North America,mobility,CN,10,0,1,2025,,,US,https://azjob.work/company/byd-north-america
-Culture Amp,software,AU,17,0,1,2025,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,AU US DE GB,https://azjob.work/company/culture-amp
-Mable,health,AU,9,0,1,2025,,,AU,https://azjob.work/company/mable
-Zilliz,ai,CN,1,0,1,2025,,,US,https://azjob.work/company/zilliz
-Carta,,,30,0,,,yes,Skilled Worker,US GB CA AU BR,https://azjob.work/company/carta
-Clara,fintech,MX,147,0,,,yes,Skilled Worker,BR MX CO AR,https://azjob.work/company/clara
-Cohere,ai,CA,81,0,,,yes,Skilled Worker,US CA GB FR DE SE,https://azjob.work/company/cohere
-Contentful,software,DE,12,0,,,yes,Skilled Worker,GB US AU DE,https://azjob.work/company/contentful
-Deputy,software,AU,6,0,,,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,AU US,https://azjob.work/company/deputy
-Graphcore,,,0,0,,,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,GB,
-KOHO,,,6,0,,,yes,Skilled Worker,CA,https://azjob.work/company/koho
-Moniepoint,fintech,NG,82,0,,,yes,Skilled Worker,NG GB PL KE ES PT,https://azjob.work/company/moniepoint
-Omnea,,,0,0,,,yes,Skilled Worker,GB,
-Stability AI,ai,US,3,0,,,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,US,https://azjob.work/company/stability-ai
-Trustpilot,software,DK,22,0,,,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,GB DK US NL DE IT AU,https://azjob.work/company/trustpilot
+Tincan,,,1,1,,,,,CH,https://azjob.work/company/tincan
+Tonies,,,1,1,,,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,GB,https://azjob.work/company/tonies
+Trustly,,,1,1,,,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,GB,https://azjob.work/company/trustly
+UPGREAT AG,,,1,1,,,,,CH,https://azjob.work/company/upgreat-ag
+Upguard,,,1,1,,,,,GB,https://azjob.work/company/upguard
+Vitestro,,,1,1,,,,,NL,https://azjob.work/company/vitestro
+Voleon,,,1,1,,,,,GB,https://azjob.work/company/voleon
+Weeztix BV,,,1,1,,,,,NL,https://azjob.work/company/weeztix-bv
+Wingtra 2,,,1,1,,,,,CH,https://azjob.work/company/wingtra-2
+Wundermanthompson,,,1,1,,,,,GB,https://azjob.work/company/wundermanthompson
+Zefir,,,1,1,,,,,FR,https://azjob.work/company/zefir
+Zeilenwerk,,,1,1,,,,,CH,https://azjob.work/company/zeilenwerk
+Snowflake,software,US,287,0,404,2025,,,US DE AU GB PL CA NL FR BR SE CO CH,https://azjob.work/company/snowflake
+Pinterest,consumer,US,101,0,301,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,US IE CA AU CH BR,https://azjob.work/company/pinterest
+Stripe,fintech,US,398,0,211,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,US IE CA GB MX AU DE ES FR RO LU NZ,https://azjob.work/company/stripe
+Roblox,,,54,0,206,2025,yes,Skilled Worker,US CA BR GB,https://azjob.work/company/roblox
+SoFi,fintech,US,58,0,168,2025,,,US,https://azjob.work/company/sofi
+Twilio,software,US,79,0,161,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,US GB IE CO AU MX BR CA EE ES,https://azjob.work/company/twilio
+Coinbase,fintech,US,176,0,147,2025,,,US GB CA BR IE LU DE AR,https://azjob.work/company/coinbase
+Chime,fintech,US,75,0,125,2025,yes,Skilled Worker,US,https://azjob.work/company/chime
+Lyft,consumer,US,95,0,117,2025,,,US CA ES MX DE GR PL GB IE,https://azjob.work/company/lyft
+Instacart,consumer,US,63,0,109,2025,,,US CA,https://azjob.work/company/instacart
+Okta,software,US,113,0,106,2025,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,US CA IE AU GB PL MX DE UY,https://azjob.work/company/okta
+Palantir,software,US,288,0,102,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,US GB PL AU FR LT DE ES,https://azjob.work/company/palantir
+MongoDB,software,US,171,0,100,2025,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,US IE CA AU MX DE GB ES FR SE BR PL,https://azjob.work/company/mongodb
+Reddit,consumer,US,148,0,88,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,US GB NL CA IE DE AU,https://azjob.work/company/reddit
+Cloudflare,software,US,2,0,87,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,MX,https://azjob.work/company/cloudflare
+Datadog,software,US,224,0,78,2025,,,US FR NL GB AU IE MX ES DE CO CA IT,https://azjob.work/company/datadog
+Dropbox,software,US,77,0,60,2025,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,US CA MX IE PL AU,https://azjob.work/company/dropbox
+Zoominfo,,,56,0,59,2025,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,US CA GB,https://azjob.work/company/zoominfo
+Scale AI,ai,US,116,0,47,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,US GB CA,https://azjob.work/company/scale-ai
+Duolingo,consumer,US,50,0,46,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,US MX,https://azjob.work/company/duolingo
+Figma,software,US,124,0,45,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,US GB BR DE FR IE,https://azjob.work/company/figma
+Gusto,fintech,US,79,0,45,2025,,,US CA,https://azjob.work/company/gusto
+Nextdoor,,,34,0,42,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,US,https://azjob.work/company/nextdoor
+Nuro,mobility,US,99,0,39,2025,,,US,https://azjob.work/company/nuro
+Asana,software,US,46,0,36,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,US CA PL DE IE FR AU GB,https://azjob.work/company/asana
+Gotion,mobility,CN,130,0,36,2025,,,US DE,https://azjob.work/company/gotion
+Epic Games,,,48,0,35,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,US CA GB BR,https://azjob.work/company/epic-games
+Plaid,fintech,US,126,0,31,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,US GB,https://azjob.work/company/plaid
+WeRide,mobility,CN,0,0,31,2025,,,DE,
+Discord,consumer,US,26,0,29,2025,,,US,https://azjob.work/company/discord
+Brex,fintech,US,247,0,27,2025,,,US CA BR,https://azjob.work/company/brex
+XPENG,mobility,CN,13,0,27,2025,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,US MX BR,https://azjob.work/company/xpeng
+Cerebras,hardware,US,98,0,26,2025,,,US CA NO,https://azjob.work/company/cerebras
+Toast,,,215,0,26,2025,yes,Skilled Worker,US IE CA GB AU,https://azjob.work/company/toast
+Amplitude,,,44,0,24,2025,,,US CA BR AU,https://azjob.work/company/amplitude
+Weee!,consumer,US,15,0,24,2025,,,US,https://azjob.work/company/weee
+CoreWeave,software,US,315,0,22,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,US GB CA,https://azjob.work/company/coreweave
+Ramp,fintech,US,167,0,22,2025,yes,Skilled Worker,US GB CA SE,https://azjob.work/company/ramp
+Squarespace,consumer,US,19,0,22,2025,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,US IE,https://azjob.work/company/squarespace
+GenScript,biotech,CN,47,0,21,2025,,,US NL,https://azjob.work/company/genscript
+Quora,consumer,US,6,0,19,2025,,,US,https://azjob.work/company/quora
+Vanta,,,21,0,19,2025,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,US GB IE AU CA,https://azjob.work/company/vanta
+NerdWallet,fintech,US,15,0,18,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,US CA,https://azjob.work/company/nerdwallet
+Together AI,ai,US,66,0,16,2025,,,US NL GB,https://azjob.work/company/together-ai
+Harvey,ai,US,285,0,14,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,US GB DE AU IE CA FR MX BR IT SE ES,https://azjob.work/company/harvey
+Benchling,software,US,52,0,13,2025,yes,Skilled Worker,US CH GB,https://azjob.work/company/benchling
+Faire,consumer,US,54,0,13,2025,,,US CA GB,https://azjob.work/company/faire
+Fivetran,,,129,0,12,2025,yes,Skilled Worker,US CA RS IE DE GB,https://azjob.work/company/fivetran
+Sierra,ai,US,146,0,11,2025,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,US GB CA SE DE ES FR NL AU,https://azjob.work/company/sierra
+Mixpanel,,,32,0,10,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,US GB AU,https://azjob.work/company/mixpanel
+Perplexity,ai,US,141,0,10,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,US RS GB,https://azjob.work/company/perplexity
+SHEIN,ecommerce,CN,11,0,10,2025,,,US,https://azjob.work/company/shein
+Mercury,fintech,US,34,0,9,2025,,,CA US,https://azjob.work/company/mercury
+Celonis,software,DE,53,0,7,2025,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,US DE ES FR GB NL CH DK IT CA SE,https://azjob.work/company/celonis
+Decagon,ai,US,87,0,7,2025,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,US GB AU BR,https://azjob.work/company/decagon
+Airbyte,,,8,0,6,2025,,,US CA,https://azjob.work/company/airbyte
+Wealthfront,,,12,0,6,2025,,,US,https://azjob.work/company/wealthfront
+Writer,ai,US,46,0,6,2025,yes,Skilled Worker,US GB,https://azjob.work/company/writer
+Pagerduty,,,36,0,5,2025,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,US PT CA GB CL,https://azjob.work/company/pagerduty
+Peloton,,,8,0,5,2025,,,US GB PL,https://azjob.work/company/peloton
+Xero,software,NZ,105,0,5,2025,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,CA AU NZ GB US ZA,https://azjob.work/company/xero
+Cockroach Labs,software,US,2,0,3,2025,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,US CA GB,https://azjob.work/company/cockroach-labs
+Snyk,,,18,0,3,2025,yes,Skilled Worker,US GB RO CH PT DE BR NL,https://azjob.work/company/snyk
+Vercel,,,14,0,3,2025,yes,Skilled Worker,US GB AU DE,https://azjob.work/company/vercel
+Midjourney,ai,US,2,0,2,2025,,,US,https://azjob.work/company/midjourney
+Modal,ai,US,2,0,2,2025,,,US GB SE,https://azjob.work/company/modal
+Rocket Lab,hardware,NZ,556,0,2,2025,,,US NZ CA DE,https://azjob.work/company/rocket-lab
+BYD North America,mobility,CN,22,0,1,2025,,,US CA,https://azjob.work/company/byd-north-america
+Culture Amp,software,AU,6,0,1,2025,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,US AU DE GB,https://azjob.work/company/culture-amp
+ElevenLabs,ai,US,38,0,1,2025,,,GB US PL SE MX AU DE CO NL FR AR,https://azjob.work/company/elevenlabs
+Flix,mobility,DE,20,0,1,2025,,,DE PL BG PT MX CL UA US NL PE HR CA,https://azjob.work/company/flix
+Mable,health,AU,15,0,1,2025,,,AU,https://azjob.work/company/mable
+Wise,fintech,GB,0,0,1,2025,yes,Religious Worker; Tier 2 Ministers of Religion,US,
+Zilliz,ai,CN,5,0,1,2025,,,US,https://azjob.work/company/zilliz
+Back Market,ecommerce,FR,21,0,,,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,FR ES,https://azjob.work/company/back-market
+Carta,,,21,0,,,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,US GB CA AU,https://azjob.work/company/carta
+Circle,,,4,0,,,yes,Skilled Worker,US,https://azjob.work/company/circle
+Clara,fintech,MX,114,0,,,yes,Skilled Worker,MX BR CO CL CR DO EC GT PA PE,https://azjob.work/company/clara
+Cohere,ai,CA,93,0,,,yes,Skilled Worker,CA US GB DE FR SE CZ NL ES,https://azjob.work/company/cohere
+Contentful,software,DE,7,0,,,yes,Skilled Worker,GB DE FR NL,https://azjob.work/company/contentful
+DeepL,ai,DE,6,0,,,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,GB DE,https://azjob.work/company/deepl
+Deputy,software,AU,1,0,,,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,AU,https://azjob.work/company/deputy
+GetYourGuide,consumer,DE,41,0,,,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,DE CH FR US IT MX,https://azjob.work/company/getyourguide
+GoCardless,fintech,GB,13,0,,,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,GB LV PT FR,https://azjob.work/company/gocardless
+Helsing,ai,DE,50,0,,,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,DE US ES GB SE,https://azjob.work/company/helsing
+Hypersonica,,,1,0,,,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,GB,https://azjob.work/company/hypersonica
+Isometric,,,0,0,,,yes,Skilled Worker,GB,
+KOHO,,,4,0,,,yes,Skilled Worker,CA,https://azjob.work/company/koho
+Launchdarkly,,,17,0,,,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,US GB IE AU,https://azjob.work/company/launchdarkly
+Lunar,fintech,DK,2,0,,,yes,Skilled Worker,US GB,https://azjob.work/company/lunar
+Mirakl,software,FR,3,0,,,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,FR DE GB US,https://azjob.work/company/mirakl
+Moniepoint,fintech,NG,34,0,,,yes,Skilled Worker,NG PT PL GB KE ES,https://azjob.work/company/moniepoint
+Pleo,fintech,DK,3,0,,,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,PT GB ES DK DE NL,https://azjob.work/company/pleo
+Raisin,fintech,DE,8,0,,,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,DE US GB,https://azjob.work/company/raisin
+Sentry,,,7,0,,,yes,Skilled Worker,US CA AT,https://azjob.work/company/sentry
+Sparta Global,,,0,0,,,yes,Skilled Worker,GB,
+Stability AI,ai,US,1,0,,,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,US,https://azjob.work/company/stability-ai
+Synthesia,ai,GB,12,0,,,yes,Skilled Worker,GB US,https://azjob.work/company/synthesia
+Trustpilot,software,DK,15,0,,,yes,Skilled Worker; Global Business Mobility: Senior or Specialist Worker,GB DK US DE NL,https://azjob.work/company/trustpilot
+Typeform,software,ES,2,0,,,yes,Global Business Mobility: Senior or Specialist Worker; Skilled Worker,DE US GB,https://azjob.work/company/typeform
